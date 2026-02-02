@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.pyc
+__pycache__/
+generated_audio/
+generated_images/
+final_drama_video.mp4
+server_error.log
+.DS_Store
+.vscode/
